@@ -16,8 +16,8 @@ Smart Content Delivery System: three TCP content servers sit behind one virtual 
 
 | Deliverable | Folder | What it contains |
 | --- | --- | --- |
-| D1 | root of the repo (`d1-submission`) | Base system: raw socket server and client, Mininet topology, Ryu controller with round robin, least connections and aware policies, basic link and server failure demo |
-| D2 | `d2/` (`d2-submission`) | Final system: UDP load reports to the controller, link monitoring, static baseline policy, make-before-break rerouting, server failure detection, rebalancing, scripted experiments and analysis |
+| D1 | root of the repo ([tag d1-submission](https://github.com/aniketkb28/smart-content-delivery-system/tree/d1-submission)) | Base system: raw socket server and client, Mininet topology, Ryu controller with round robin, least connections and aware policies, basic link and server failure demo |
+| D2 | [d2/](https://github.com/aniketkb28/smart-content-delivery-system/tree/main/d2) ([tag d2-submission](https://github.com/aniketkb28/smart-content-delivery-system/tree/d2-submission)) | Final system: UDP load reports to the controller, link monitoring, static baseline policy, make-before-break rerouting, server failure detection, rebalancing, scripted experiments and analysis |
 
 Reports: `docs/D1_report.pdf` and `docs/D2_report.pdf`.
 
